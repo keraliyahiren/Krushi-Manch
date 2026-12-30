@@ -1,288 +1,112 @@
-# 🌱 Krushi Manch — Agricultural Information Platform
+# Krushi Manch
 
-**Krushi Manch** is a multilingual, web-based agricultural platform designed to help farmers access crop-related information, cultivation guidance, and agricultural resources through a simple and user-friendly interface.
+A PHP/MySQL agricultural information and services project. The repository contains a main website and several related modules for agricultural information, equipment rental, marketplace workflows, farm expense tracking, and communication.
 
-The project was developed as a Bachelor of Computer Applications (BCA) project at Silver Oak University, Ahmedabad, Gujarat, India.
-
----
-
-## 📖 About the Project
-
-Farmers often face difficulties accessing reliable information about crop cultivation, suitable soil conditions, seasonal requirements, crop diseases, and their management.
-
-Krushi Manch aims to bridge this information gap by providing a centralized digital knowledge hub for farmers and agricultural enthusiasts.
-
-The platform focuses on making agricultural knowledge easier to access through structured crop profiles, visual resources, multilingual content, and a responsive web interface.
-
-### 🎯 Objectives
-
-- Provide detailed information about different crop varieties.
-- Help farmers understand crop seasons, growing duration, and soil requirements.
-- Share information about common crop diseases and management practices.
-- Improve accessibility through multilingual content.
-- Encourage informed farming decisions and sustainable agricultural practices.
-- Create a foundation for future agricultural services and integrations.
-
----
-
-## ✨ Features
-
-### 🌾 Crop Information
-
-- Information covering more than 50 crop varieties, as described in the project thesis.
-- Crop growing seasons and cultivation duration.
-- Soil and climate requirements.
-- Common crop diseases and management practices.
-- Crop images and visual references.
-
-### 🌐 Multilingual Support
-
-- Designed to make agricultural information accessible to users from different linguistic backgrounds.
-- Supports language selection and multilingual content as described in the project requirements.
-- Provides a foundation for expanding regional language support.
-
-### 🔎 Search and Filtering
-
-- Find crop information more conveniently.
-- Support crop discovery using relevant crop attributes.
-- Help users navigate agricultural information efficiently.
-
-### 👤 User Management
-
-- User registration and login requirements.
-- User profile management.
-- Different access levels for users and administrators.
-
-### 🛠️ Content Management
-
-- Manage crop information through administrative functionality.
-- Maintain agricultural resources and related content.
-- Support content updates and platform maintenance.
-
-### 📢 Notifications and Feedback
-
-- Planned support for announcements and agricultural updates.
-- Feedback submission for questions, suggestions, and reported issues.
-- Potential notifications for seasonal advice, pest outbreaks, and other important information.
-
----
-
-## 🧰 Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Web page structure |
-| CSS3 | Styling and responsive layouts |
-| JavaScript | Client-side interactivity |
-| PHP | Server-side processing and application logic |
-| MySQL | Relational database management |
-| Bootstrap | Responsive interface components, where used |
-| XAMPP / WAMP / LAMP | Local development server environment |
-| phpMyAdmin | Database administration |
-| Visual Studio Code | Code editing and development |
-| Git | Version control, where used |
-
----
-
-## 🏗️ System Architecture
-
-Krushi Manch follows a web-based client-server architecture.
+## Repository map
 
 ```text
-          User / Farmer / Admin
-                   |
-                   v
-          Web Browser Interface
-         HTML + CSS + JavaScript
-                   |
-                   v
-             PHP Backend
-       Application and Data Logic
-                   |
-                   v
-             MySQL Database
-                   |
-                   v
-        Crop and User Information
-```
-
-The frontend presents information and collects user input. The PHP backend processes application requests, while MySQL provides persistent storage for relevant application data.
-
----
-
-## 👥 Intended Users
-
-### Farmers
-Access crop information, cultivation guidance, and agricultural resources.
-
-### Agricultural Experts
-Contribute agricultural knowledge, resources, and guidance where supported.
-
-### Administrators
-Manage users, crop information, announcements, and other administrative content according to their permissions.
-
-### General Visitors
-Explore publicly available agricultural information.
-
----
-
-## 💻 Installation and Setup
-
-The thesis documents PHP and MySQL as the core backend technologies and identifies XAMPP, WAMP, or LAMP as possible local development environments.
-
-### Prerequisites
-
-Install the following:
-
-- XAMPP, WAMP, or another compatible Apache/PHP/MySQL environment.
-- PHP 7.x or 8.x, according to your application's compatibility.
-- MySQL.
-- A modern web browser.
-- A code editor such as Visual Studio Code.
-
-### Step 1: Clone the Repository
-
-```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-```
-
-Move into the downloaded project directory:
-
-```bash
-cd <YOUR_PROJECT_FOLDER>
-```
-
-Replace the placeholders with your actual GitHub repository URL and project folder name.
-
-### Step 2: Configure the Local Server
-
-For XAMPP:
-
-1. Start Apache and MySQL from the XAMPP Control Panel.
-2. Copy the project folder into the `htdocs` directory.
-3. Keep the project folder structure intact.
-
-Example:
-
-```text
-C:/xampp/htdocs/krushi-manch/
-```
-
-### Step 3: Configure the Database
-
-1. Open phpMyAdmin in your browser.
-2. Create the MySQL database required by the application.
-3. Import the SQL file supplied with the project, if available.
-4. Update the database connection settings in the PHP configuration file.
-
-**Important:** The exact database name, SQL import filename, and PHP configuration path depend on the source code. Check your repository before configuring them.
-
-### Step 4: Open the Application
-
-If the folder is located at `C:/xampp/htdocs/krushi-manch/`, open:
-
-```text
-http://localhost/krushi-manch/
-```
-
-If your project's entry point or folder name differs, use the corresponding local URL.
-
----
-
-## 📂 Project Structure
-
-The exact folder structure depends on the repository. A typical PHP application may be organized as follows:
-
-```text
-krushi-manch/
-├── index.php
-├── assets/
-│   ├── css/
-│   ├── js/
-│   └── images/
-├── includes/
-├── pages/
-├── config/
-├── database/
-├── uploads/
+Krushi-Manch/
+├── index.php                 # Main entry page
+├── welcome.php               # Welcome/dashboard page
+├── db.php                    # Main MySQL connection configuration
+├── logout.php
+├── style.css
+├── fonts.css
+├── partials/                 # Shared navigation and database include
+├── Auth/                     # Login, registration, and profile pages
+├── INFOHUB/                  # Crop and farming information pages
+├── rental-service/           # Equipment rental catalogue and pages
+├── marketplace/              # Marketplace pages, including admin/user areas
+├── farm-expense-tracker/     # Farm expense entry and summary pages
+├── RTC/                      # Chat/message module
+├── EMI calculator/           # Standalone EMI calculator (HTML/CSS/JS)
+├── image/                    # Project images
+├── ADANI FONT/               # Font assets
+├── Krushi-Manch PPT.pptx     # Project presentation
+├── Krushi_Manch_Thesis.pdf   # Project thesis (PDF)
 └── README.md
 ```
 
-This is an illustrative structure, not a verified listing of the original source files. Adjust it to match your actual repository.
+## Main modules
 
----
-
-## 🔐 Security Considerations
-
-For a secure deployment, the application should use:
-
-- Server-side validation of submitted data.
-- Prepared SQL statements to reduce SQL injection risks.
-- Secure password hashing.
-- Role-based authorization for administrative operations.
-- Output escaping to reduce cross-site scripting risks.
-- HTTPS for deployed environments.
-- Secure configuration of database credentials.
-
----
-
-## 🔮 Future Enhancements
-
-The thesis identifies several possible future improvements:
-
-- Weather forecasting and regional weather alerts.
-- Updated agricultural market prices.
-- Crop disease and pest management resources.
-- Crop yield prediction and AI-powered recommendations.
-- Image-based crop disease detection.
-- Offline access to selected agricultural information.
-- Community discussion forums and expert Q&A.
-- Government schemes and subsidy information.
-- Advanced analytics and reporting.
-- Additional regional languages and mobile support.
-
-These are potential extensions described in the project documentation; their availability depends on the implemented version.
-
----
-
-## 🎓 Academic Project Information
-
-| Detail | Information |
+| Module | What it contains |
 |---|---|
-| Project Name | Krushi Manch |
-| Project Type | Web-Based Agricultural Information Platform |
-| Degree | Bachelor of Computer Applications (BCA) |
-| Institution | Silver Oak University |
-| Department | Department of Computer Application |
-| Location | Ahmedabad, Gujarat, India |
-| Project Guide | Mr. Harsh Patel |
-| Project Duration | Six months, as stated in the thesis |
-| Technologies | HTML, CSS, JavaScript, PHP, MySQL |
+| Main website | Entry and welcome pages |
+| `Auth/` | Login, registration, and profile-related pages |
+| `INFOHUB/` | Crop details, crop diseases, crop management, farming tips, irrigation, pesticides, herbicides, and soil health pages |
+| `rental-service/` | Equipment categories such as tractor, plough, cultivator, and harvester |
+| `marketplace/` | Marketplace landing page and admin/user areas |
+| `farm-expense-tracker/` | Expense entry and summary pages |
+| `RTC/` | Chat interface and message endpoints |
+| `EMI calculator/` | Standalone browser-based EMI calculator |
 
-### Project Contributors
+## Technology
 
-- Satapara Abhi
-- Kadivar Het
-- Ubhadiya Chirag
-- Keraliya Hiren
+- PHP for server-side pages and application logic
+- MySQL / MySQLi for database access
+- HTML, CSS, and JavaScript for user interfaces
+- Apache/PHP local server environment such as XAMPP
 
----
+## Run locally
 
-## 🤝 Contributions
+### Prerequisites
 
-Suggestions and improvements are welcome.
+- XAMPP or another environment with Apache, PHP, and MySQL
+- A modern web browser
+- Git (optional)
 
-1. Fork the repository.
-2. Create a feature branch.
-3. Make and test your changes.
-4. Commit your changes with a meaningful message.
-5. Open a pull request describing your contribution.
+### 1. Clone the repository
 
----
+```bash
+git clone https://github.com/keraliyahiren/Krushi-Manch.git
+cd Krushi-Manch
+```
 
+### 2. Configure Apache
 
-## 🌱 Vision
+For XAMPP, copy the repository into `C:\\xampp\\htdocs\\Krushi-Manch`, then start Apache and MySQL.
 
-**Krushi Manch — Making agricultural knowledge more accessible through technology.**
+### 3. Configure MySQL
 
-The project aims to support farmers with accessible information, promote informed cultivation practices, and provide a foundation for future digital agriculture services.
+The root `db.php` currently connects to:
+
+| Setting | Current local value |
+|---|---|
+| Host | `localhost` |
+| Database | `krushi-manch` |
+| Port | `3307` |
+| Username | `root` |
+| Password | Blank |
+
+Change these values to match your local MySQL installation. Some modules contain their own database connection files, so review the relevant module's `db.php` before running it.
+
+**Database schema:** No root-level SQL dump is included in the repository listing. Create/import the tables expected by the PHP code before using database-backed modules. Do not assume that creating an empty database is sufficient.
+
+### 4. Open the application
+
+With the folder located at `C:\\xampp\\htdocs\\Krushi-Manch`, visit:
+
+```text
+http://localhost/Krushi-Manch/
+```
+
+Open standalone modules through their own paths, for example `/EMI%20calculator/`. The exact route depends on the folder name and the module entry file.
+
+## Project documentation
+
+- [Project presentation](Krushi-Manch%20PPT.pptx)
+- [Project thesis (PDF)](Krushi_Manch_Thesis.pdf)
+
+## Development notes
+
+- Preserve the existing directory names when navigating the project; several names contain spaces or mixed capitalization.
+- The repository includes separate modules that may have separate database configuration and setup requirements.
+- Verify each module locally before deployment.
+- Replace local development database settings before deploying.
+- Use prepared statements, server-side validation, output escaping, authentication checks, and CSRF protection before exposing database-backed forms to the internet.
+- Keep real credentials and private configuration out of version control.
+
+## Maintainer
+
+**Hiren Keraliya**  
+[GitHub](https://github.com/keraliyahiren) · [LinkedIn](https://linkedin.com/in/keraliyahiren/)
